@@ -1,5 +1,20 @@
 {
- "assets": {},
+ "assets": {
+  "big-plantfruitfood-tex-res-pack-over-100-plants": "0106f84349fa34cf3afcf4c4c63ed6b0892ca50d",
+  "calinous-texture-pack": "5cb30f61a2ffe434e9896925594dde90ad813a66",
+  "camera-lens": "66b8e90b47df1849ed4e65810ee001569c2e4baa",
+  "camo-texture-pack-1": "94648e27423e10a24f176b51c1e4419fd1411c34",
+  "cobble-path-texture": "6c9b480324cd2d3c3b443edd65cc866a48e8e206",
+  "color-palette": "8bad068165a456c0ed33812ed6e35f1ffc1f6c05",
+  "decayed-tiles-free-tiling-texture": "760888ad6e39ef5d6dfbe9a37a0d76cd6713a8ff",
+  "decorative-floor-free-tiling-texture": "376c0c7e6dc391bec25953ef696fc55414897194",
+  "do-a-space-game": "97fc12e263ce41e77aa7f0b9e6981512ed0b1c33",
+  "dungeon-bricks-tileset": "87c6fb87699968edad7ed3c43df4338210240f60",
+  "floor-texture": "3582979dc9052758af975583808d0456d7eac003",
+  "free-stylized-lawngrassweeds": "33fa4f6b63db93f519f3783d544e33881cd06437",
+  "free-texture-resource-pack-metal-and-other": "5eff9e04077ca7be889cc32b1acc386e3798e616",
+  "free-texture-resource-pack-metal-nature-wood-and-structures": "c7a49ca7f360c1f74a830a9b144ee64ae558946d"
+ },
  "license": "https://creativecommons.org/publicdomain/zero/1.0/",
  "site": "https://opengameart.org",
  "source": "opengameart",
